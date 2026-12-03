@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Latihan live coding: Mini Pokedex dengan fetch API dan JavaScript murni.">
+  <title>Mini Pokedex</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="kartu">
+    <h1>Mini Pokedex</h1>
+
+    <form id="searchForm">
+      <label class="sr-only" for="searchInput">Nama Pokémon</label>
+      <input id="searchInput" type="text" placeholder="Contoh: pikachu" autocomplete="off">
+      <button type="submit">Cari</button>
+    </form>
+
+    <!-- Tombol ini tidur sampai M5 (bonus): baru dibangunkan lewat js/app.js -->
+    <button id="randomButton" type="button" class="tombol-kejutan">Kejutan!</button>
+
+    <div id="result" aria-live="polite"></div>
+  </main>
+
+  <footer>
+    <small>Data hidup di <a href="https://pokeapi.co" target="_blank" rel="noopener">PokeAPI</a> — internet harus aktif selama sesi</small>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
